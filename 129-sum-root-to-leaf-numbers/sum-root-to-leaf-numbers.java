@@ -13,38 +13,26 @@
  *     }
  * }
  */
-class Solution {
-    void funn(TreeNode node, List<List<Integer>> res, List<Integer> singlepath, int total) 
+class Solution 
+{
+    int funn(TreeNode node , int sum)
     {
-        if (node == null) {
-            return;
+        if(node==null)
+        {
+            return 0;
         }
-        singlepath.add(node.val);
+        sum=sum*10+node.val;
 
-        if (node.left == null && node.right == null) {
-            res.add(new ArrayList<>(singlepath));
+        if(node.left==null && node.right==null)
+        {
+            return sum;
         }
 
-        funn(node.left, res, singlepath, total);
-        funn(node.right, res, singlepath, total);
-
-        singlepath.remove(singlepath.size() - 1);
+        return funn(node.left , sum ) + funn(node.right , sum);
     }
-
-    public int sumNumbers(TreeNode root) {
-        List<List<Integer>> res = new ArrayList<>();
-        List<Integer> singlepath = new ArrayList<>();
-        int total = 0;
-        funn(root, res, singlepath, total);
-        for (List<Integer> arr : res) {
-            int num = 0;
-
-            for (int digit : arr) {
-                num = num * 10 + digit;
-            }
-
-            total += num;
-        }
-        return total;
+    public int sumNumbers(TreeNode root) 
+    {
+        int sum=0;
+            return funn(root , sum);   
     }
 }
