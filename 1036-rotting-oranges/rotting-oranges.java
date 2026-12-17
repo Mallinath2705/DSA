@@ -30,7 +30,7 @@ class Solution
                 if(grid[i][j]==2)
                 {
                     q.offer(new int[]{i,j});
-                    grid[i][j]=-1;
+                    grid[i][j]=-1;// offer kelya vr visited ahe mhnun tyala lagech -1 set kel 
                 }
                 else if(grid[i][j]==1)
                 {
@@ -52,8 +52,8 @@ class Solution
 
                 for(int[] d : directions)
                 {
-                    int nr=row+d[0];
-                    int nc=col+d[1];
+                    int nr=row+d[0];  //nr mhnje next row
+                    int nc=col+d[1]; //nc mhnje next coloumn
 
                     if(isvalidfunn(nr,nc,n,m) && grid[nr][nc]==1)
                     {
