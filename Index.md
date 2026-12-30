@@ -9,3 +9,6 @@ All solved problems organized by pattern/category.
 
 ## Two Pointers
 - [Reverse String II](./LeetCode/Easy/Reverse%20String%20II) - *Easy*
+
+## String
+- [Longest Common Prefix](./LeetCode/Easy/Longest%20Common%20Prefix) - *Easy*
