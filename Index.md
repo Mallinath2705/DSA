@@ -16,3 +16,6 @@ All solved problems organized by pattern/category.
 
 ## Arrays & Hashing
 - [Intersection of Two Arrays II](./LeetCode/Easy/Intersection%20of%20Two%20Arrays%20II) - *Easy*
+
+## HashMapp
+- [Isomorphic Strings](./LeetCode/Easy/Isomorphic%20Strings) - *Easy*
