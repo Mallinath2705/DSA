@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Shuffle the Array](./LeetCode/Easy/Shuffle%20the%20Array) - *Easy*
 - [Concatenation of Array](./LeetCode/Easy/Concatenation%20of%20Array) - *Easy*
 - [Contains Duplicate II](./LeetCode/Easy/Contains%20Duplicate%20II) - *Easy*
 - [Length of Last Word](./LeetCode/Easy/Length%20of%20Last%20Word) - *Easy*
